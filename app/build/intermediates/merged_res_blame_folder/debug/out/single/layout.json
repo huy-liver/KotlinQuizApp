@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.kotlinquizapp-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.kotlinquizapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.kotlinquizapp-mergeDebugResources-3:/layout/activity_result.xml",
+        "source": "com.example.kotlinquizapp-main-6:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.example.kotlinquizapp-mergeDebugResources-3:/layout/item_review.xml",
+        "source": "com.example.kotlinquizapp-main-6:/layout/item_review.xml"
+    },
+    {
+        "merged": "com.example.kotlinquizapp-mergeDebugResources-3:/layout/activity_quiz.xml",
+        "source": "com.example.kotlinquizapp-main-6:/layout/activity_quiz.xml"
+    }
+]
